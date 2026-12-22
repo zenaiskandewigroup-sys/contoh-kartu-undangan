@@ -76,6 +76,32 @@
  .gallery-grid{gap:42px}.gallery-story,.gallery-story:nth-child(even){grid-template-columns:1fr;gap:12px}.gallery-story:nth-child(even)>img{order:0}.gallery-story>img{aspect-ratio:5/4;max-height:360px}.gallery-caption{padding:5px}
 }
 
+/* Refined stationery cover: balanced scale, clear recipient, no overlap */
+.cover{padding:clamp(18px,4vh,42px) 22px;background:radial-gradient(ellipse at 50% 42%,#fffef9 0%,#f7f4ed 72%)}
+.envelope-scene{width:min(100%,460px);max-width:460px;min-height:min(760px,calc(100svh - 36px));padding:clamp(12px,3vh,30px) 10px;gap:clamp(14px,2.6vh,24px);justify-content:center}
+.envelope-scene>.cover-kicker{font-size:10px;letter-spacing:.34em;margin:0 0 3px;color:#697568}
+.envelope{width:min(82vw,350px);height:clamp(176px,48vw,224px);max-height:224px;filter:drop-shadow(0 16px 22px rgba(54,55,42,.16))}
+.envelope-back{background:linear-gradient(135deg,#e9e5d9,#d9d2c1);border:1px solid #c9c1b0}
+.envelope-letter{left:8%;width:84%;height:94%;top:2%;padding:18px 12px 12px;background:linear-gradient(145deg,#fffef9,#f5f0e4);border-color:#e4ddce}
+.letter-monogram{font-size:25px}.letter-rule{margin:7px auto}.letter-title{font-size:7px;letter-spacing:.26em}.letter-names{font-size:clamp(20px,5.8vw,27px);margin:8px 0 3px;gap:6px}.letter-names i{font-size:16px}.envelope-pocket{background:linear-gradient(145deg,#eee9dc 0 49.5%,#d8d1c0 50% 100%);clip-path:polygon(0 0,50% 59%,100% 0,100% 100%,0 100%)}
+.envelope-flap{background:linear-gradient(160deg,#f4f0e5,#d8d0bd);clip-path:polygon(0 0,100% 0,50% 61%)}
+.wax-seal{width:54px;height:54px;font-size:16px;border-width:2px;box-shadow:0 4px 12px #4d2d2738, inset 0 1px 3px #fff5}
+.recipient-block{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:0;min-height:38px}
+.recipient-block span{font-size:8px;letter-spacing:.25em;color:#8b8b7e}
+.recipient-block strong{font:500 17px var(--serif);color:#344236;max-width:80vw;overflow-wrap:anywhere}
+.envelope-open{min-width:205px;padding:16px 28px;box-shadow:0 8px 20px rgba(57,77,58,.12);letter-spacing:.14em}
+.cover-note{font-size:9px;letter-spacing:.14em;margin-top:0}
+.envelope-hint{font-size:17px;margin-top:0;color:#858575}
+.envelope.opened .envelope-letter{transform:translateY(-118px)}
+@media(max-width:620px){
+ .envelope-scene{min-height:calc(100svh - 24px);gap:clamp(13px,2.1vh,20px);padding:12px 8px}
+ .envelope{width:min(80vw,320px);height:clamp(172px,53vw,205px)}
+ .envelope.opened .envelope-letter{transform:translateY(-100px)}
+ .recipient-block strong{font-size:16px}
+ .envelope-open{min-width:190px}
+}
+@media(max-height:680px){.envelope-scene{gap:10px;min-height:calc(100svh - 20px)}.envelope{height:170px}.envelope-hint{font-size:14px}}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -167,13 +193,12 @@
           <div class="letter-title">You're invited</div>
           <div class="letter-names"><span id="coverBride"></span><i>&</i><span id="coverGroom"></span></div>
           <div class="cover-date" id="coverDate"></div>
-          <div class="letter-to">PREPARED ESPECIALLY FOR</div>
-          <strong class="letter-guest" id="guestName"></strong>
         </div>
         <div class="envelope-pocket"></div>
         <div class="envelope-flap"></div>
         <div class="wax-seal" id="waxSeal">A<span>&</span>A</div>
       </div>
+      <div class="recipient-block"><span>INVITATION FOR</span><strong id="guestName">Tamu Undangan</strong></div>
       <button class="btn envelope-open" id="openInvitation">Buka Undangan <span>↗</span></button>
       <div class="cover-note" id="demoLabel"></div>
       <div class="envelope-hint">A little invitation, made with love</div>
