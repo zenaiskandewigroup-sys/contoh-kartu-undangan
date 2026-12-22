@@ -41,10 +41,41 @@
   </script>
   <style>
     :root{--ink:#29362d;--muted:#788078;--paper:#f7f4ed;--paper2:#eeeade;--green:#536b55;--green2:#84937d;--gold:#b69a69;--line:rgba(65,82,66,.2);--serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--content:760px}
-    *{box-sizing:border-box}html{scroll-behavior:auto;scroll-padding-top:20px;max-width:100%;overflow-x:clip}body{margin:0;max-width:100%;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;overflow-x:clip}img,svg,video,canvas{max-width:100%}body.locked{overflow:hidden}a{color:inherit}button{font:inherit}.wrap{width:min(100% - 40px,var(--content));margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:10px;color:var(--green);font-weight:600}.serif{font-family:var(--serif);font-weight:400}.section{position:relative;padding:100px 0;text-align:center;overflow:hidden}.section-title{font:500 clamp(42px,8vw,68px)/.95 var(--serif);margin:12px 0 18px}.section-copy{max-width:520px;margin:0 auto;color:var(--muted);font-size:13px;line-height:1.9}.ornament{color:var(--gold);letter-spacing:.45em;font-size:13px;margin:20px 0}.btn{border:1px solid var(--green);background:var(--green);color:#fff;padding:14px 25px;border-radius:2px;letter-spacing:.12em;text-transform:uppercase;font-size:10px;cursor:pointer;transition:.3s}.btn:hover{background:transparent;color:var(--green)}.btn-outline{background:transparent;color:var(--green)}.btn-outline:hover{background:var(--green);color:#fff}.cover{position:fixed;inset:0;z-index:50;background:var(--paper);display:grid;place-items:center;text-align:center;padding:30px;transition:opacity 1s ease,visibility 1s ease}.cover.closed{opacity:0;visibility:hidden;pointer-events:none}.cover-inner{width:min(100%,520px);position:relative;padding:55px 25px}.cover-photo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,244,237,.5),rgba(247,244,237,.88)),url("gambar/hero.jpg") center/cover;opacity:.22;z-index:-1}.cover-frame{border:1px solid var(--line);padding:45px 20px}.cover-kicker{font-size:10px;letter-spacing:.3em;text-transform:uppercase}.cover-names{font:400 clamp(56px,12vw,92px)/.78 var(--serif);margin:30px 0 20px}.cover-names span{display:block;font-size:.5em;color:var(--gold);margin:15px}.cover-date{font-size:11px;letter-spacing:.16em;margin:20px 0 28px}.guest{font-size:12px;color:var(--muted);margin:0 0 18px}.guest strong{display:block;color:var(--ink);font-weight:500;margin-top:6px;font-size:15px}.cover .btn{margin-top:10px}.cover-note{font-size:9px;color:var(--muted);margin-top:22px;letter-spacing:.08em}.hero{min-height:100svh;display:grid;place-items:center;position:relative;text-align:center;background:linear-gradient(180deg,rgba(23,37,27,.18),rgba(23,37,27,.55)),url("gambar/hero.jpg") center/cover;color:#fff;padding:80px 20px}.hero:after{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.45);pointer-events:none}.hero-content{position:relative;z-index:2}.hero .eyebrow{color:#f1e8d5}.hero-names{font:400 clamp(64px,13vw,112px)/.76 var(--serif);margin:32px 0}.hero-names span{display:block;font-size:.48em;margin:17px;color:#e8d9bd}.hero-date{letter-spacing:.2em;font-size:11px}.scroll-hint{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.scroll-hint:after{content:"";display:block;width:1px;height:34px;background:#fff;margin:12px auto 0;animation:line 1.7s infinite}@keyframes line{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(0);transform-origin:bottom}}
+    *{box-sizing:border-box}html{scroll-behavior:auto;scroll-padding-top:20px;width:100%;max-width:100%;overflow-x:hidden}body{margin:0;width:100%;max-width:100%;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;overflow-x:clip}img,svg,video,canvas{max-width:100%}body.locked{overflow:hidden}a{color:inherit}button{font:inherit}.wrap{width:min(100% - 40px,var(--content));margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:10px;color:var(--green);font-weight:600}.serif{font-family:var(--serif);font-weight:400}.section{position:relative;padding:100px 0;text-align:center;overflow:hidden}.section-title{font:500 clamp(42px,8vw,68px)/.95 var(--serif);margin:12px 0 18px}.section-copy{max-width:520px;margin:0 auto;color:var(--muted);font-size:13px;line-height:1.9}.ornament{color:var(--gold);letter-spacing:.45em;font-size:13px;margin:20px 0}.btn{border:1px solid var(--green);background:var(--green);color:#fff;padding:14px 25px;border-radius:2px;letter-spacing:.12em;text-transform:uppercase;font-size:10px;cursor:pointer;transition:.3s}.btn:hover{background:transparent;color:var(--green)}.btn-outline{background:transparent;color:var(--green)}.btn-outline:hover{background:var(--green);color:#fff}.cover{position:fixed;inset:0;z-index:50;background:var(--paper);display:grid;place-items:center;text-align:center;padding:30px;transition:opacity 1s ease,visibility 1s ease}.cover.closed{opacity:0;visibility:hidden;pointer-events:none}.cover-inner{width:min(100%,520px);position:relative;padding:55px 25px}.cover-photo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,244,237,.5),rgba(247,244,237,.88)),url("gambar/hero.jpg") center/cover;opacity:.22;z-index:-1}.cover-frame{border:1px solid var(--line);padding:45px 20px}.cover-kicker{font-size:10px;letter-spacing:.3em;text-transform:uppercase}.cover-names{font:400 clamp(56px,12vw,92px)/.78 var(--serif);margin:30px 0 20px}.cover-names span{display:block;font-size:.5em;color:var(--gold);margin:15px}.cover-date{font-size:11px;letter-spacing:.16em;margin:20px 0 28px}.guest{font-size:12px;color:var(--muted);margin:0 0 18px}.guest strong{display:block;color:var(--ink);font-weight:500;margin-top:6px;font-size:15px}.cover .btn{margin-top:10px}.cover-note{font-size:9px;color:var(--muted);margin-top:22px;letter-spacing:.08em}.hero{min-height:100svh;display:grid;place-items:center;position:relative;text-align:center;background:linear-gradient(180deg,rgba(23,37,27,.18),rgba(23,37,27,.55)),url("gambar/hero.jpg") center/cover;color:#fff;padding:80px 20px}.hero:after{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.45);pointer-events:none}.hero-content{position:relative;z-index:2}.hero .eyebrow{color:#f1e8d5}.hero-names{font:400 clamp(64px,13vw,112px)/.76 var(--serif);margin:32px 0}.hero-names span{display:block;font-size:.48em;margin:17px;color:#e8d9bd}.hero-date{letter-spacing:.2em;font-size:11px}.scroll-hint{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.scroll-hint:after{content:"";display:block;width:1px;height:34px;background:#fff;margin:12px auto 0;animation:line 1.7s infinite}@keyframes line{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(0);transform-origin:bottom}}
 /* Botanical motion layers */
 .botanical{position:absolute;z-index:3;pointer-events:none;opacity:0;transform:translateX(-115%) scale(.88);transform-origin:top left}.branch{width:190px;height:260px;top:0;left:-12px;animation:sway 8s ease-in-out infinite}.branch.right{left:auto;right:-12px;transform:translateX(115%) scaleX(-1) scale(.88);transform-origin:top right}.branch svg{width:100%;height:100%;overflow:visible}.branch path{fill:none;stroke:#344c38;stroke-width:2;stroke-linecap:round}.branch ellipse{fill:#71866b;opacity:.8}.opened .branch{animation:branchOpen 2.4s cubic-bezier(.2,.75,.25,1) forwards,sway 8s ease-in-out 2.4s infinite}.opened .branch.right{animation:branchOpenRight 2.4s cubic-bezier(.2,.75,.25,1) forwards,sway 8s ease-in-out 2.4s infinite}@keyframes branchOpen{to{opacity:.82;transform:translateX(0) scale(1)}}@keyframes branchOpenRight{to{opacity:.82;transform:translateX(0) scaleX(-1) scale(1)}}@keyframes sway{0%,100%{rotate:-1.5deg}50%{rotate:2deg}}
 .quote{background:var(--paper2)}.quote-mark{font:80px var(--serif);line-height:.5;color:var(--gold)}.quote-text{font:italic 28px/1.3 var(--serif);max-width:600px;margin:25px auto}.couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:48px}.person{min-width:0}.person-photo{width:100%;aspect-ratio:4/5;object-fit:cover;background:#e5e0d4;filter:saturate(.8)}.person h3{font:500 38px var(--serif);margin:22px 0 4px}.person p{font-size:11px;line-height:1.8;color:var(--muted);margin:6px 0}.amp{font:italic 48px var(--serif);color:var(--gold);margin:35px 0 -12px}.countdown{display:flex;justify-content:center;gap:clamp(12px,4vw,36px);margin:40px 0}.timebox strong{display:block;font:500 clamp(34px,7vw,54px) var(--serif);color:var(--green)}.timebox span{font-size:9px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}.event-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:42px;text-align:center}.event-card{padding:34px 22px;border:1px solid var(--line);background:rgba(255,255,255,.25)}.event-card h3{font:500 38px var(--serif);margin:0 0 12px}.event-card p{font-size:12px;line-height:1.9;color:var(--muted)}.event-card .btn{margin-top:12px}.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:42px}.gallery-grid img{width:100%;height:100%;min-height:180px;max-height:380px;object-fit:cover;cursor:zoom-in;transition:transform .6s,filter .6s;filter:saturate(.82)}.gallery-grid img:nth-child(3n+2){transform:translateY(30px)}.gallery-grid img:hover{filter:saturate(1);transform:scale(1.015)}.gift-card{max-width:420px;margin:38px auto 0;padding:35px 24px;border:1px solid var(--line);background:rgba(255,255,255,.35)}.gift-card .bank{font:500 32px var(--serif)}.gift-card .number{font-size:19px;letter-spacing:.1em;margin:18px 0 7px}.gift-card .holder{font-size:11px;color:var(--muted);margin-bottom:22px}.form{max-width:540px;margin:38px auto 0;text-align:left}.field{margin:0 0 16px}.field label{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;color:var(--green)}.field input,.field select,.field textarea{width:100%;padding:14px 13px;border:1px solid var(--line);background:rgba(255,255,255,.45);color:var(--ink);font:13px var(--sans);border-radius:0;outline:none}.field textarea{min-height:110px;resize:vertical}.form .btn{width:100%}.form-note{font-size:10px;color:var(--muted);line-height:1.7;margin-top:14px}.wishes{max-width:540px;margin:30px auto 0;text-align:left}.wish{padding:15px 0;border-bottom:1px solid var(--line)}.wish strong{font-size:12px}.wish span{font-size:10px;color:var(--green);margin-left:8px}.wish p{font-size:12px;color:var(--muted);line-height:1.7;margin:7px 0 0}.closing{background:var(--green);color:#f7f4ed;padding:110px 20px}.closing .eyebrow{color:#d9c7a5}.closing h2{font:400 clamp(55px,11vw,90px)/.85 var(--serif);margin:28px 0}.closing p{font-size:12px;line-height:1.9;color:rgba(255,255,255,.75);max-width:500px;margin:20px auto}.closing .ornament{color:#d9c7a5}.footer{padding:22px;text-align:center;font-size:9px;letter-spacing:.15em;color:var(--muted)}.music-toggle{position:fixed;right:18px;bottom:18px;z-index:20;width:46px;height:46px;border-radius:50%;border:1px solid var(--green);background:var(--paper);color:var(--green);display:none;place-items:center;cursor:pointer;box-shadow:0 5px 25px #0001}.music-toggle.show{display:grid}.music-toggle.playing span{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}.reveal.visible{opacity:1;transform:translateY(0)}.lightbox{position:fixed;inset:0;background:#111e;z-index:80;display:none;place-items:center;padding:20px}.lightbox.open{display:grid}.lightbox img{max-width:min(92vw,900px);max-height:86svh;object-fit:contain}.lightbox button{position:absolute;top:18px;right:20px;background:none;border:0;color:white;font-size:30px;cursor:pointer}.petal{position:absolute;top:-20px;width:9px;height:14px;border-radius:100% 0 100% 0;background:#c4b99a;opacity:.45;animation:fall linear infinite;pointer-events:none}@keyframes fall{to{transform:translate3d(60px,110vh,0) rotate(500deg)}}@media(max-width:620px){.section{padding:78px 0}.wrap{width:min(100% - 34px,var(--content))}.couple-grid{gap:15px}.person h3{font-size:30px}.event-grid{grid-template-columns:1fr}.gallery-grid{gap:9px}.gallery-grid img{min-height:140px}.branch{width:108px;height:158px;left:-8px}.branch.right{right:-8px}.quote-text{font-size:24px}.cover-inner{padding:25px 12px}.cover-frame{padding:38px 12px}}
+
+
+/* Envelope opening experience */
+.cover{background:radial-gradient(ellipse at 50% 38%,#fffdf7 0%,var(--paper) 68%);overflow:hidden}
+.envelope-scene{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;max-width:560px;padding:25px 12px}
+.envelope-scene>.cover-kicker{margin-bottom:8px;letter-spacing:.32em}
+.envelope{position:relative;width:min(100%,390px);height:265px;perspective:1100px;filter:drop-shadow(0 22px 28px rgba(54,55,42,.13));isolation:isolate}
+.envelope-back{position:absolute;inset:0;background:#d9d4c4;border:1px solid #c8c0ad;border-radius:3px}
+.envelope-letter{position:absolute;z-index:2;left:7%;top:5%;width:86%;height:88%;background:#fffdf7;border:1px solid #e5dfd0;text-align:center;padding:22px 12px 12px;display:flex;flex-direction:column;align-items:center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1);box-shadow:0 3px 12px #433b2412}
+.letter-monogram{font:500 29px var(--serif);color:var(--green)}.letter-monogram i{font-size:17px;color:var(--gold)}.letter-rule{height:1px;width:42%;background:var(--gold);margin:9px auto}.letter-title,.letter-to{font-size:8px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.letter-names{display:flex;gap:8px;align-items:center;font:500 23px var(--serif);color:var(--ink);margin:10px 0 5px}.letter-names i{font-size:17px;color:var(--gold)}.letter-names span{display:inline}.letter-names span:first-child:after{content:""} .letter-names{flex-wrap:wrap;justify-content:center}.letter-to{margin-top:12px;font-size:7px}.letter-guest{font-size:12px;margin-top:5px;font-weight:500}
+.envelope-pocket{position:absolute;z-index:3;inset:0;background:linear-gradient(145deg,#e9e4d7 0 49.5%,#d7d1c1 50% 100%);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border:1px solid #c9c1b0}
+.envelope-flap{position:absolute;z-index:4;inset:0;background:linear-gradient(160deg,#f0ecdf,#d9d2c1);clip-path:polygon(0 0,100% 0,50% 61%);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden}
+.wax-seal{position:absolute;z-index:5;left:50%;top:52%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#b88d70,#805343 75%);border:2px solid #d5b89b;color:#f6e6d2;font:500 15px var(--serif);box-shadow:0 3px 9px #4d2d2738;transition:opacity .4s,transform .5s}.wax-seal span{font-size:9px;margin:0 2px}
+.envelope.opened .envelope-flap{transform:rotateX(180deg);z-index:1}.envelope.opened .envelope-letter{transform:translateY(-145px);transition-delay:.35s}.envelope.opened .wax-seal{opacity:0;transform:translate(-50%,-50%) scale(.4)}
+.envelope-open{min-width:190px}.envelope-open span{margin-left:10px}.envelope-hint{font:italic 16px var(--serif);color:var(--muted);letter-spacing:.04em}
+.story-section{padding-bottom:40px}.story-chapters{width:min(100% - 40px,920px);margin:40px auto 0;display:grid;gap:80px}
+.story-chapter{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(25px,6vw,75px);text-align:left}
+.story-chapter:nth-child(even){grid-template-columns:.95fr 1.05fr}.story-chapter:nth-child(even) .story-chapter-media{order:2}
+.story-chapter-media{overflow:hidden;aspect-ratio:4/5;background:var(--paper2)}.story-chapter-media img{width:100%;height:100%;object-fit:cover;display:block}
+.story-chapter-copy{padding:20px 0}.story-chapter-copy h3,.gallery-caption h3{font:500 clamp(34px,5vw,52px)/.98 var(--serif);margin:16px 0}.story-chapter-copy p,.gallery-caption p{font-size:13px;line-height:2;color:var(--muted);max-width:440px}
+.gallery-grid{display:flex;flex-direction:column;gap:65px;margin-top:55px;text-align:left}
+.gallery-story{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(22px,5vw,60px)}
+.gallery-story:nth-child(even){grid-template-columns:.9fr 1.1fr}.gallery-story:nth-child(even)>img{order:2}
+.gallery-story>img{width:100%;aspect-ratio:5/4;min-height:0;max-height:480px;object-fit:cover;cursor:zoom-in}
+.gallery-caption{padding:15px 0}.gallery-caption h3{font-size:clamp(32px,4vw,46px)}
+@media(max-width:620px){
+ .envelope{width:min(100%,330px);height:230px}.envelope-letter{padding-top:17px}.envelope.opened .envelope-letter{transform:translateY(-115px)}
+ .story-chapters{width:calc(100% - 36px);gap:55px}.story-chapter,.story-chapter:nth-child(even){grid-template-columns:1fr;gap:15px}.story-chapter:nth-child(even) .story-chapter-media{order:0}.story-chapter-media{aspect-ratio:5/4;max-height:420px}.story-chapter-copy{padding:8px 5px}
+ .gallery-grid{gap:42px}.gallery-story,.gallery-story:nth-child(even){grid-template-columns:1fr;gap:12px}.gallery-story:nth-child(even)>img{order:0}.gallery-story>img{aspect-ratio:5/4;max-height:360px}.gallery-caption{padding:5px}
+}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -86,12 +117,21 @@
       storyText:"Dua hati, dua perjalanan, dipertemukan dalam satu cerita. Dengan penuh rasa syukur, kami mengundang Anda untuk menjadi bagian dari hari istimewa kami.",
       closingText:"Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Anda berkenan hadir dan memberikan doa restu."
     },
+    story: {
+      enabled:true,
+      chapters:[
+        {eyebrow:"Chapter I · The First Meeting",title:"A Serendipitous Beginning",text:"Tidak semua kisah indah dimulai dengan sesuatu yang besar. Ada yang berawal dari pertemuan sederhana, percakapan singkat, dan dua orang yang perlahan menemukan kenyamanan satu sama lain. Hari demi hari, kami belajar bahwa kebahagiaan sering hadir melalui hal-hal kecil yang dibagikan bersama.",image:"gambar/gallery-1.jpg",imageAlt:"Awal perjalanan Arkan dan Aurelia"},
+        {eyebrow:"Chapter II · Growing Together",title:"A Love That Grows",text:"Kami melewati banyak cerita, saling mengenal lebih dalam, belajar memahami perbedaan, dan bertumbuh menjadi pribadi yang lebih baik. Dalam setiap langkah, kami menemukan alasan baru untuk saling mendukung dan menjaga kepercayaan.",image:"gambar/gallery-2.jpg",imageAlt:"Kenangan perjalanan bersama"},
+        {eyebrow:"Chapter III · The Promise",title:"Choosing Forever",text:"Waktu mengajarkan kami bahwa cinta bukan hanya tentang perasaan, tetapi juga tentang keputusan untuk tetap berjalan berdampingan. Dengan keyakinan dan doa keluarga, kami memilih untuk melangkah menuju perjalanan baru sebagai satu keluarga.",image:"gambar/gallery-3.jpg",imageAlt:"Momen penuh makna"},
+        {eyebrow:"Chapter IV · Our Next Chapter",title:"A Beautiful Forever",text:"Kini, dengan hati yang penuh syukur, kami ingin merayakan awal babak baru ini bersama orang-orang yang berarti dalam hidup kami. Semoga setiap doa yang mengiringi menjadi bagian indah dari perjalanan panjang yang akan kami bangun bersama.",image:"gambar/gallery-4.jpg",imageAlt:"Menyambut hari bahagia"}
+      ]
+    },
     design: {
       theme:"botanical", primaryColor:"#536b55", secondaryColor:"#84937d",
       backgroundColor:"#f7f4ed", paperAlt:"#eeeade", textColor:"#29362d",
       accentColor:"#b69a69", headingFont:"Cormorant Garamond", bodyFont:"DM Sans",
       showBotanical:true, showFallingPetals:true, revealAnimations:true,
-      cinematicScrollDuration:83000
+      cinematicScrollDuration:52000
     },
     media: {
       hero:"gambar/hero.jpg", background:"gambar/background.jpg",
@@ -117,17 +157,26 @@
   </script>
 
   <div class="cover" id="cover">
-    <div class="cover-inner">
-      <div class="cover-photo"></div>
-      <div class="cover-frame">
-        <div class="cover-kicker" id="coverEyebrow"></div>
-        <div class="cover-names"><span id="coverBride"></span><span>&</span><span id="coverGroom"></span></div>
-        <div class="cover-date" id="coverDate"></div>
-        <div class="ornament">✦ &nbsp; ✦ &nbsp; ✦</div>
-        <p class="guest">Kepada Yth.<strong id="guestName"></strong></p>
-        <button class="btn" id="openInvitation">Buka Undangan</button>
-        <div class="cover-note" id="demoLabel"></div>
+    <div class="cover-inner envelope-scene">
+      <div class="cover-kicker" id="coverEyebrow"></div>
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">
+          <div class="letter-monogram" id="envelopeMonogram">A <i>&</i> A</div>
+          <div class="letter-rule"></div>
+          <div class="letter-title">You're invited</div>
+          <div class="letter-names"><span id="coverBride"></span><i>&</i><span id="coverGroom"></span></div>
+          <div class="cover-date" id="coverDate"></div>
+          <div class="letter-to">PREPARED ESPECIALLY FOR</div>
+          <strong class="letter-guest" id="guestName"></strong>
+        </div>
+        <div class="envelope-pocket"></div>
+        <div class="envelope-flap"></div>
+        <div class="wax-seal" id="waxSeal">A<span>&</span>A</div>
       </div>
+      <button class="btn envelope-open" id="openInvitation">Buka Undangan <span>↗</span></button>
+      <div class="cover-note" id="demoLabel"></div>
+      <div class="envelope-hint">A little invitation, made with love</div>
     </div>
   </div>
 
@@ -152,6 +201,15 @@
         <h2 class="section-title" id="storyTitle"></h2>
         <p class="section-copy" id="storyText"></p>
       </div>
+    </section>
+
+    <section class="section story-section" id="ourStorySection">
+      <div class="wrap reveal">
+        <div class="eyebrow">A Story Written Together</div>
+        <h2 class="section-title">Our Journey</h2>
+        <p class="section-copy">Setiap pertemuan memiliki cerita. Inilah beberapa bab kecil dari perjalanan yang membawa kami sampai ke hari ini.</p>
+      </div>
+      <div class="story-chapters" id="storyChapters"></div>
     </section>
 
     <section class="section">
@@ -346,11 +404,39 @@
       eventGrid.appendChild(card);
     });
 
+    const chapterHost=$("storyChapters");
+    if(cfg.story && cfg.story.enabled){
+      cfg.story.chapters.filter(ch=>ch && ch.title).forEach((chapter,i)=>{
+        const article=document.createElement("article"); article.className="story-chapter reveal";
+        const media=document.createElement("div"); media.className="story-chapter-media";
+        const img=document.createElement("img"); img.src=chapter.image||""; img.alt=chapter.imageAlt||chapter.title; img.loading="lazy";
+        media.appendChild(img);
+        const copy=document.createElement("div"); copy.className="story-chapter-copy";
+        const eyebrow=document.createElement("div"); eyebrow.className="eyebrow"; eyebrow.textContent=chapter.eyebrow||`Chapter ${i+1}`;
+        const title=document.createElement("h3"); title.textContent=chapter.title;
+        const text=document.createElement("p"); text.textContent=chapter.text||"";
+        copy.append(eyebrow,title,text); article.append(media,copy); chapterHost.appendChild(article);
+      });
+    }else if($("ourStorySection")) $("ourStorySection").hidden=true;
+
     const gallery=$("galleryGrid");
+    const galleryStories=[
+      "Ada momen yang tidak membutuhkan banyak kata. Cukup sebuah tatapan, senyum, dan rasa syukur karena dipertemukan.",
+      "Di antara banyak perjalanan, kami belajar menikmati setiap langkah dan menghargai hal-hal sederhana yang membuat cerita ini berarti.",
+      "Setiap kenangan menyimpan cerita tentang dukungan, tawa, pembelajaran, dan harapan yang tumbuh bersama.",
+      "Hari istimewa ini bukan akhir dari sebuah kisah, melainkan awal dari perjalanan panjang yang ingin kami jalani bersama.",
+      "Kami menyimpan setiap momen sebagai pengingat bahwa kebahagiaan selalu lebih indah ketika dibagikan.",
+      "Terima kasih telah menjadi bagian dari cerita kami. Semoga kehangatan hari ini tinggal sebagai kenangan baik."
+    ];
     cfg.media.gallery.filter(Boolean).forEach((src,i)=>{
+      const item=document.createElement("article"); item.className="gallery-story reveal";
       const img=document.createElement("img"); img.src=src; img.alt=`Foto momen pernikahan ${i+1}`; img.loading="lazy";
       img.addEventListener("click",()=>{ $("lightboxImage").src=src; $("lightbox").classList.add("open"); });
-      gallery.appendChild(img);
+      const copy=document.createElement("div"); copy.className="gallery-caption";
+      const number=document.createElement("span"); number.className="eyebrow"; number.textContent=`A MEMORY · 0${i+1}`;
+      const heading=document.createElement("h3"); heading.textContent=["The Little Things","Moments We Keep","A Story in Frames","Side by Side","With Grateful Hearts","To Be Continued"][i]||`A Memory to Keep`;
+      const paragraph=document.createElement("p"); paragraph.textContent=galleryStories[i]||"Sebuah kenangan indah dalam perjalanan kami.";
+      copy.append(number,heading,paragraph); item.append(img,copy); gallery.appendChild(item);
     });
     $("closeLightbox").addEventListener("click",()=>$("lightbox").classList.remove("open"));
     $("lightbox").addEventListener("click",e=>{if(e.target===$("lightbox"))$("lightbox").classList.remove("open");});
@@ -376,6 +462,10 @@
 
     // Opening transition: music, botanical atmosphere and a paced cinematic scroll.
     $("openInvitation").addEventListener("click",async()=>{
+      $("envelope").classList.add("opened");
+      $("openInvitation").disabled=true;
+      $("openInvitation").textContent="Membuka undangan…";
+      await new Promise(resolve=>setTimeout(resolve,1250));
       $("cover").classList.add("closed");
       document.body.classList.remove("locked");
       $("mainContent").setAttribute("aria-hidden","false");
